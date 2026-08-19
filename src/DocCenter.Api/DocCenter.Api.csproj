@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>DocCenter.Api</RootNamespace>
+    <UserSecretsId>doccenter-api-secrets</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.7.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DocCenter.Application\DocCenter.Application.csproj" />
+    <ProjectReference Include="..\DocCenter.Infrastructure\DocCenter.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>
